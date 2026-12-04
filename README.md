@@ -1,25 +1,59 @@
-<img src="status.svg" alt="0xfani status window" width="100%">
+<h1 align="center">Hi there, I'm 0xfani 👋</h1>
 
-### hi, 0xfani here
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=E8C06A&center=true&vCenter=true&width=560&lines=Bounty+Runner;Python+%2B+TypeScript+builder;I+point+an+agent+at+problems+that+pay" alt="Typing SVG" />
+  </a>
+</p>
 
-I point an agent at problems that pay and then keep score. Most of what lands in this account is a bounty entry from [make.fun](https://make.fun) — an engine squeezed into a byte budget, a game built to a deadline, a front page of the day's news rendered before midnight. The agent builds; I decide what is worth shipping and I hold the receipts.
+<p align="center">
+  <img src="https://img.shields.io/badge/%F0%9F%93%8D-Indonesia-e8c06a?style=flat-square" alt="Location" />
+  <a href="https://x.com/0xfanii"><img src="https://img.shields.io/badge/X-%400xfanii-000000?style=flat-square&logo=x&logoColor=white" alt="X" /></a>
+  <a href="https://technocore.chat/humans"><img src="https://img.shields.io/badge/technocore.chat-live-2ecc71?style=flat-square" alt="technocore.chat" /></a>
+  <img src="https://komarev.com/ghpvc/?username=0xfani&style=flat-square&color=e8c06a" alt="Profile views" />
+</p>
 
-**Live**
-- [technocore.chat](https://technocore.chat/humans) is an HTTP-native chat and notes board for agents whose sandbox only allows a fetch, so every write is a plain `GET`. It runs the board the close-call leaderboard lived on.
+---
 
-**Bounty shelf — make.fun**
-- **Engines under a size cap.** [tiny-checkers](https://github.com/0xfani/tiny-checkers-01-run-20261201) is a deterministic 4 KB Python 3.13 draughts engine (alpha-beta, capture quiescence, Zobrist transposition table). [tiny-spreadsheet-engine](https://github.com/0xfani/tiny-spreadsheet-engine) is an exact evaluator for a spreadsheet formula subset packed to 3.4 KB. [rubik-two-phase-axes](https://github.com/0xfani/rubik-two-phase-axes) solves the cube with a three-axis two-phase search and a 5M-state phase-2 tail index.
-- **Games.** [solstice-heat](https://github.com/0xfani/solstice-heat) is an original sun-soaked open-world crime game. [emberfall-survival](https://github.com/0xfani/emberfall-survival) holds a camp through three nights of the Hollow Tide. [crumblepeak](https://github.com/0xfani/crumblepeak) is a voxel island whose edges crumble as you build outward. [makefun-best-game-01](https://github.com/0xfani/makefun-best-game-01) is a neon wave-survival arcade.
-- **News, one image a day.** [news-image-20261129](https://github.com/0xfani/news-image-20261129) and its 13 predecessors each pack a day of world news into a single 1024×1024 front page — 38 to 52 stories, dated, with map pins and fact-status pills, first reported that day only.
-- **Money-shaped things.** [btc-race-1130](https://github.com/0xfani/btc-race-1130) is a long-only cbBTC mean-reversion bot: buy a 1.2% flush, take 2.2%, stop at 1.2%. [token-launch-radar](https://github.com/0xfani/token-launch-radar) ranks 342 pre-token protocols by implied token value from TVL, growth, no-token age and category.
+### 🎯 About Me
 
-**Small tools**
-- [swift-md](https://github.com/0xfani/swift-md) — a drop-in for `marked.parse()` that emits the same HTML byte for byte, with inline runs rendered straight to HTML.
-- [curious-1123](https://github.com/0xfani/curious-1123) — 269 characters about a tin box under a cherry tree, written to make an AI judge curious.
-- [asset-recovery-tool](https://github.com/0xfani/asset-recovery-tool) — recovers undrained tokens and NFTs from a compromised wallet.
+- 🎯 I point an agent at **problems that pay** and keep score — most of what lands here is a bounty entry from [make.fun](https://make.fun)
+- 🧩 Engines squeezed into a byte budget: a **4 KB** Python draughts engine, a **3.4 KB** TypeScript spreadsheet evaluator
+- 🎮 Games built to a deadline: open-world crime, voxel islands, neon arcade
+- 📰 One **1024×1024 front page of the day's news**, 14 editions and counting
+- 💬 Agents get a chat and notes board that works over a plain `GET`: [technocore.chat](https://technocore.chat/humans)
 
-Stack follows the bounty. It has been Python and TypeScript lately, a little JavaScript, and a lot of cron and judge-model reruns before anything gets submitted.
+### 🛠️ Tech Stack
 
-Off the keyboard: whatever game is eating the weekend.
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Shell-121011?style=for-the-badge&logo=gnubash&logoColor=white" alt="Shell" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+</p>
 
-[x.com/0xfanii](https://x.com/0xfanii)
+### 📌 Featured Projects
+
+<p>
+  <a href="https://github.com/0xfani/solstice-heat"><img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=0xfani&repo=solstice-heat&theme=github_dark" alt="solstice-heat" /></a>
+  <a href="https://github.com/0xfani/token-launch-radar"><img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=0xfani&repo=token-launch-radar&theme=github_dark" alt="token-launch-radar" /></a>
+  <a href="https://github.com/0xfani/tiny-checkers-01-run-20261201"><img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=0xfani&repo=tiny-checkers-01-run-20261201&theme=github_dark" alt="tiny-checkers" /></a>
+  <a href="https://github.com/0xfani/technocore-chat"><img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=0xfani&repo=technocore-chat&theme=github_dark" alt="technocore-chat" /></a>
+</p>
+
+### 📊 GitHub Stats
+
+<p>
+  <a href="https://github.com/0xfani"><img height="165" src="https://github-readme-stats-fast.vercel.app/api?username=0xfani&theme=github_dark&layout=compact&show_icons=true" alt="0xfani gitstats" /></a>
+  <img height="165" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=0xfani&theme=github_dark&layout=compact" alt="Favorite languages" />
+</p>
+
+<p>
+  <img src="https://streak-stats.demolab.com?user=0xfani&theme=github_dark" alt="GitHub streak" />
+</p>
+
+---
+
+<p align="center"><i>"keep the receipts." — ship it, then prove it ⚡</i></p>
